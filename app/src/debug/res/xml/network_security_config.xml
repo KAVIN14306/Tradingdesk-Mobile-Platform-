@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug builds allow HTTP only for local backend testing (e.g. emulator 10.0.2.2 or LAN). -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

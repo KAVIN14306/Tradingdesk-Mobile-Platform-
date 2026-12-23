@@ -1,0 +1,6 @@
+{
+  "name": "TradingDesk",
+  "description": "Indian equity and F&O trading workbench with charts, option chain, backtesting, Pine Script, paper trading, and portfolio analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

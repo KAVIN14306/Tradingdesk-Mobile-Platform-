@@ -1,0 +1,20 @@
+{
+  "name": "tradingdesk",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "undici": "^6.29.2",
+    "ws": "^8.22.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "test": "node server/engine/pine/test.js && node server/test.js"
+  },
+  "version": "1.0.0"
+}

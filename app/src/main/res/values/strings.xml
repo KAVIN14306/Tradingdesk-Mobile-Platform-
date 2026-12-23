@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">TradingDesk</string>
+    <string name="brand_trading">Trading</string>
+    <string name="brand_desk">Desk</string>
+    <string name="cd_brand_logo">TradingDesk logo</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_server_settings">Configure server URL</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_ticker_toggle">Toggle scrolling ticker</string>
+    <string name="cd_more_menu">Open more modules</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_sign_out">Sign out</string>
+    <string name="cd_close">Close</string>
+
+    <string name="login_headline">Test every option strategy before it costs you.</string>
+    <string name="login_title">Sign in</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_first_title">Create the first account</string>
+    <string name="register_first_hint">This first account becomes the admin and can connect the broker.</string>
+    <string name="register_approval_hint">New accounts need the admin\'s approval before they can sign in.</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password_register">At least 8 characters.</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_create_account">Create account</string>
+    <string name="action_switch_to_register">Create a new account</string>
+    <string name="action_switch_to_login">I already have an account</string>
+    <string name="action_show">Show</string>
+    <string name="action_hide">Hide</string>
+    <string name="disclaimer_simulated">Simulated results are not a promise of future returns.</string>
+
+    <string name="server_sheet_title">Backend Server</string>
+    <string name="server_url_label">Server Base URL</string>
+    <string name="server_url_placeholder">https://tradingdesk.example.com</string>
+    <string name="server_url_help">Connect to your self-hosted TradingDesk Node.js backend. Broker API keys stay encrypted on the server and are never stored on this device.</string>
+    <string name="server_not_configured">Set your TradingDesk server URL to sign in and stream live or simulated prices.</string>
+    <string name="server_save">Save &amp; connect</string>
+    <string name="server_cancel">Cancel</string>
+    <string name="server_configure_action">Configure server</string>
+
+    <string name="approval_active">Admin approved your account. You can sign in now.</string>
+    <string name="approval_pending">Waiting for admin approval. This screen updates automatically.</string>
+    <string name="approval_disabled">The admin has disabled this account.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_charts">Charts</string>
+    <string name="nav_chain">Chain</string>
+    <string name="nav_trade">Paper</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_codespace">Codespace</string>
+    <string name="nav_backtest">Backtest</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_algo">Algo</string>
+    <string name="nav_runs">Saved</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+
+    <string name="real_banner_prefix">REAL TRADING IS ON.</string>
+    <string name="real_banner_body">Orders from Chain, Charts, and Trade go to your broker account. Switch back to PAPER anytime.</string>
+    <string name="mode_paper">PAPER</string>
+    <string name="mode_real">REAL</string>
+    <string name="market_simulated">Simulated</string>
+    <string name="market_live">Live</string>
+    <string name="market_closed">Closed</string>
+    <string name="ticker_empty">Connect to a backend server to stream market quotes.</string>
+    <string name="retry">Retry</string>
+    <string name="sign_out">Sign out</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="signed_in_as">Signed in as %1$s</string>
+</resources>
